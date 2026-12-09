@@ -1,3 +1,4 @@
+
 # Entornos virtuales
 .venv/
 venv/
@@ -6,9 +7,31 @@ env/
 # Archivos temporales de Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 
 # Resultados generados
 resultados/
+*.xlsx
+*.parquet
+*.csv
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
 
 # Archivos del editor
 .vscode/
+.idea/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos temporales y registros
+*.log
+*.tmp
+
+# Caché de pruebas
+.pytest_cache/
