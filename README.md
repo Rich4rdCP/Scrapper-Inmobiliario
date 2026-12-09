@@ -1,58 +1,69 @@
-# scraper-inmobiliario-rd
+istema de extracción, procesamiento y análisis de datos inmobiliarios para República Dominicana.
 
-# 🏠 Scraper Inmobiliario de República Dominicana
+Este proyecto recopila información de diferentes portales inmobiliarios, consolida los resultados en un único conjunto de datos y genera reportes analíticos para facilitar el análisis del mercado inmobiliario.
 
-## 📌 Descripción del proyecto
+📖 Acerca del proyecto
+Este repositorio corresponde a mi versión personal de un proyecto desarrollado originalmente en equipo como parte de una asignación universitaria.
 
-Este proyecto consiste en el desarrollo de un **web scraper inmobiliario utilizando Python**, cuyo objetivo es recopilar, organizar y analizar información de propiedades publicadas en diferentes plataformas inmobiliarias de la República Dominicana.
+El objetivo de este repositorio es mantener, documentar y mejorar el proyecto original como parte de mi portafolio personal de desarrollo y análisis de datos.
 
-El sistema utiliza técnicas de web scraping para extraer automáticamente información de las páginas **Plusval, Corotos y SuperCasas**, con una meta de **200 propiedades por plataforma, para un total de 600 propiedades**.
+Repositorio original del proyecto
+Proyecto grupal original:
 
-El proyecto forma parte de una actividad académica en la que aplicamos conocimientos de programación orientada a objetos, funciones, clases, librerías, procesamiento de datos y generación de reportes.
+Repositorio original
 
-## 🎯 Objetivos
+Mi contribución
+Desarrollo y mantenimiento de mi versión personal del proyecto.
+Reorganización y documentación del código.
+Mejora de la estructura del repositorio.
+Adaptación para portafolio profesional.
+Futuras mejoras y corrección de errores.
+🚀 Características
+Extracción automática de anuncios inmobiliarios.
+Soporte para múltiples plataformas.
+Procesamiento y limpieza de datos.
+Exportación a Excel y Parquet.
+Generación automática de reportes HTML.
+Registro de tiempos de ejecución y métricas del scraping.
+Arquitectura modular basada en Programación Orientada a Objetos.
+🌐 Fuentes soportadas
+Plataforma	Estado
+Plusval	✅
+Corotos	✅
+SuperCasas	✅
+🛠 Tecnologías utilizadas
+Backend
+Python 3
+Programación Orientada a Objetos (POO)
+Web Scraping
+Requests
+BeautifulSoup4
+Procesamiento de Datos
+Pandas
+NumPy
+Reportes y Análisis
+YData Profiling
+JSON
+Desarrollo
+Git
+GitHub
+VS Code
+📊 Datos recopilados
+Para cada propiedad el sistema intenta obtener:
 
-- Automatizar la extracción de información inmobiliaria.
-- Obtener 200 propiedades de cada plataforma.
-- Recopilar un total de 600 registros.
-- Organizar la información utilizando pandas.
-- Generar reportes estadísticos y visualizaciones en HTML.
-- Exportar los resultados a Excel, Parquet y JSON.
-- Registrar la duración de las solicitudes HTTP y del proceso completo.
+Fuente de origen
+Título de la propiedad
+Precio
+Ubicación
+Vendedor
+Tamaño
+Habitaciones
+Baños
+Parqueos
+Algunos datos pueden no estar disponibles dependiendo de la información proporcionada por cada plataforma.
 
-## 🛠️ Tecnologías utilizadas
-
-| Tecnología | Función |
-|---|---|
-| Python | Lenguaje principal del proyecto |
-| Requests | Realizar solicitudes HTTP |
-| BeautifulSoup (bs4) | Analizar HTML y extraer información |
-| Pandas | Organizar y procesar los datos |
-| ydata-profiling | Generar reportes estadísticos en HTML |
-| Time | Medir la duración de las solicitudes |
-| JSON | Almacenar el reporte de estatus |
-| Git y GitHub | Control de versiones y colaboración |
-
-## 📊 Información recopilada
-
-Por cada propiedad se obtiene la siguiente información:
-
-1. Fuente de información.
-2. Nombre de la propiedad.
-3. Precio.
-4. Ubicación.
-5. Vendedor.
-6. Tamaño.
-7. Número de habitaciones.
-8. Número de baños.
-9. Número de parqueos.
-
-Algunos campos pueden aparecer vacíos cuando la plataforma no proporciona esa información.
-
-## 📂 Estructura del proyecto
-
-```text
-Segundo-parcial/
+🏗 Arquitectura del proyecto
+scraper-inmobiliario-rd/
 │
 ├── main.py
 ├── config.py
@@ -72,82 +83,52 @@ Segundo-parcial/
 │   └── reportes.py
 │
 └── resultados/
-```
+⚙️ Flujo de trabajo
+Selección de las plataformas a consultar.
+Extracción automática de propiedades.
+Consolidación de resultados.
+Procesamiento mediante Pandas.
+Generación de métricas y estadísticas.
+Exportación de resultados.
+📁 Archivos generados
+El sistema genera automáticamente:
 
-## ⚙️ Funcionamiento
-
-El sistema se divide en diferentes componentes:
-
-**1. Scrapers:** se encargan de conectarse a las plataformas inmobiliarias y extraer la información mediante Requests y BeautifulSoup.
-
-**2. Modelo Propiedad:** organiza los datos de cada inmueble mediante una clase de Python.
-
-**3. DataProcessor:** recibe las propiedades extraídas y las convierte en un DataFrame utilizando pandas.
-
-**4. EstatusScraping:** registra la fecha, la duración de las solicitudes HTTP, el tiempo total, la cantidad de propiedades obtenidas y las propiedades más cara y más barata.
-
-**5. Exportador:** genera automáticamente los archivos de resultados y el reporte estadístico en HTML mediante ydata-profiling.
-
-## 📁 Archivos generados
-
-Al ejecutar el programa se generan los siguientes archivos en la carpeta `resultados`:
-
-- `propiedades.xlsx`: tabla de propiedades en Excel.
-- `propiedades.parquet`: conjunto de datos en formato Parquet.
-- `reporte_datos.html`: reporte estadístico con visualizaciones.
-- `estatus_scraping.json`: información de ejecución, solicitudes y tiempos.
-
-## 🚀 Instalación y ejecución
-
-**1. Clonar el repositorio:**
-
-```bash
-git clone https://github.com/jhanseljazael0224-bit/Segundo-parcial.git
-```
-
-**2. Entrar al proyecto:**
-
-```bash
-cd Segundo-parcial
-```
-
-**3. Instalar las dependencias:**
-
-```bash
+Archivo	Descripción
+propiedades.xlsx	Base de datos en Excel
+propiedades.parquet	Dataset optimizado
+reporte_datos.html	Reporte estadístico
+estatus_scraping.json	Métricas de ejecución
+🚀 Instalación
+Clonar el repositorio
+git clone https://github.com/Rich4rdCP/scraper-inmobiliario-rd.git
+Entrar al proyecto
+cd scraper-inmobiliario-rd
+Instalar dependencias
 pip install -r requirements.txt
-```
-
-**4. Ejecutar el programa:**
-
-```bash
+Ejecutar
 python main.py
-```
+🎯 Habilidades demostradas
+Este proyecto me permitió aplicar conocimientos de:
 
-El programa ejecutará los scrapers habilitados en `main.py` y generará los reportes correspondientes.
+Web Scraping
+Python
+Programación Orientada a Objetos
+Procesamiento de Datos
+Automatización
+Pandas
+Generación de Reportes
+Git y GitHub
+🔮 Mejoras futuras
+Optimización de la paginación.
+Mayor cobertura de propiedades.
+Dockerización.
+Pruebas automatizadas.
+CI/CD con GitHub Actions.
+Exportación a bases de datos SQL.
+⚠️ Aviso
+Este proyecto tiene fines educativos y de aprendizaje. El uso de técnicas de scraping debe respetar las políticas y términos de servicio de cada plataforma consultada.
 
-## 📈 Estado del desarrollo
+👨‍💻 Autor
+Richard Cabrera
 
-| Plataforma | Objetivo | Estado |
-|---|---|---|
-| Plusval | 200 propiedades | ✅ Implementado y probado |
-| Corotos | 200 propiedades | ✅ Implementado y probado |
-| SuperCasas | 200 propiedades | ✅ Implementado y probado |
-| **Total** | **600 propiedades** | ✅ Implementado |
-
-### Avances realizados
-
-Se ha desarrollado e integrado exitosamente el scraper de **Plusval**, logrando extraer 200 propiedades y generar los reportes correspondientes.
-
-El sistema también permite medir el tiempo de cada solicitud HTTP y procesar los registros utilizando pandas.
-
-Actualmente, el proyecto continúa en desarrollo para incorporar las plataformas Corotos y SuperCasas y completar la recopilación de 600 propiedades.
-
-## 🎓 Finalidad académica
-
-Este proyecto tiene fines exclusivamente educativos y busca demostrar la aplicación práctica de los conocimientos adquiridos en Python, programación orientada a objetos, web scraping, análisis de datos y trabajo colaborativo mediante GitHub.
-
-La recopilación de información debe respetar las condiciones de uso y las restricciones técnicas de cada plataforma.
-
----
-
-**Proyecto académico — Segundo Parcial | Python y Web Scraping**
+Repositorio de mantenimiento y evolución personal basado en un proyecto académico desarrollado originalmente en equipo.
