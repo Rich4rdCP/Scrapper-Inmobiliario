@@ -1,4 +1,4 @@
-# Segundo-parcial
+# scraper-inmobiliario-rd
 
 # 🏠 Scraper Inmobiliario de República Dominicana
 
